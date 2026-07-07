@@ -76,15 +76,11 @@ export default function QRGenerator() {
     }, []);
 
     useEffect(() => {
-        if (!qrRef.current) return;
+        if (!qrCode.current) return;
 
-        qrRef.current.innerHTML = "";
-
-        qrCode.current = new QRCodeStyling({
+        qrCode.current.update({
             width: size,
             height: size,
-            data: "",
-            type: "svg",
             dotsOptions: {
                 color: foreground,
                 type: "rounded",
@@ -93,9 +89,8 @@ export default function QRGenerator() {
                 color: background,
             },
         });
+    }, [size, foreground, background]);
 
-        qrCode.current.append(qrRef.current);
-    }, []);
 
     useEffect(() => {
         const data = localStorage.getItem("qr-history");
@@ -342,11 +337,19 @@ export default function QRGenerator() {
                                 e.target.value as "png" | "svg" | "jpeg"
                             )
                         }
-                        className="w-full rounded-xl border p-3"
+                        className="w-full rounded-xl border border-zinc-300 bg-white p-3 text-black dark:border-zinc-700 dark:bg-zinc-900 dark:text-white"
                     >
-                        <option value="png">PNG Image</option>
-                        <option value="svg">SVG Vector</option>
-                        <option value="jpeg">JPEG Image</option>
+                        <option value="png" className="bg-white text-black dark:bg-zinc-900 dark:text-white">
+                            PNG Image
+                        </option>
+
+                        <option value="svg" className="bg-white text-black dark:bg-zinc-900 dark:text-white">
+                            SVG Vector
+                        </option>
+
+                        <option value="jpeg" className="bg-white text-black dark:bg-zinc-900 dark:text-white">
+                            JPEG Image
+                        </option>
                     </select>
 
                     <button
