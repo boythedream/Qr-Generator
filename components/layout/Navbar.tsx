@@ -14,9 +14,7 @@ export default function Navbar() {
           </h1>
         </div>
 
-        <span className="rounded-full bg-indigo-100 px-3 py-1 text-sm font-medium text-indigo-700 dark:bg-indigo-900/40 dark:text-indigo-300">
-          Next.js 16
-        </span>
+       
       </div>
     </header>
   );
