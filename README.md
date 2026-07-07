@@ -1,36 +1,110 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# 🚀 QR Code Generator
 
-## Getting Started
+A modern QR Code Generator built with **Next.js 16**, **React**, **Tailwind CSS**, and **TypeScript**.
 
-First, run the development server:
+Generate beautiful QR codes instantly, customize their appearance, and download them in multiple formats.
+
+## ✨ Features
+
+- 🔗 Generate QR Codes from URLs
+- 🎨 Customize QR color
+- 🎨 Customize background color
+- 📏 Adjustable QR size
+- 📥 Download as PNG
+- 📥 Download as SVG
+- 📥 Download as JPEG
+- 📋 Copy URL
+- 🌍 Open URL
+- 📤 Share using Web Share API
+- 🕒 QR History (Local Storage)
+- 🌙 Dark Mode Ready
+- 📱 Responsive Design
+- ⚡ Fast performance with Next.js 16
+- ✅ Form validation using Zod + React Hook Form
+
+---
+
+## 🛠️ Tech Stack
+
+- Next.js 16
+- React 19
+- TypeScript
+- Tailwind CSS v4
+- React Hook Form
+- Zod
+- QR Code Styling
+- Lucide React
+- Sonner
+- Framer Motion
+
+---
+
+## 📦 Installation
 
 ```bash
+git clone https://github.com/YOUR_USERNAME/nextjs-qr-generator.git
+
+cd nextjs-qr-generator
+
+npm install
+
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Open:
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+```
+http://localhost:3000
+```
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+---
 
-## Learn More
+## 📸 Preview
 
-To learn more about Next.js, take a look at the following resources:
+> Add screenshots here after deployment.
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+Example:
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+```
+public/screenshots/home.png
+```
 
-## Deploy on Vercel
+```md
+![Home](public/screenshots/home.png)
+```
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+---
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+## 📁 Project Structure
+
+```
+app/
+components/
+lib/
+public/
+```
+
+---
+
+## 🚀 Deployment
+
+Deploy easily on **Vercel**.
+
+```bash
+npm run build
+```
+
+---
+
+## 👨‍💻 Author
+
+**Ghulam Raza**
+
+- GitHub: https://github.com/boythedream
+- Portfolio: https://www.codewithghullam.site/
+
+---
+
+## ⭐ Support
+
+If you found this project helpful, consider giving it a ⭐ on GitHub.
